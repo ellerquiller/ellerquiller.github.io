@@ -1,149 +1,637 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eric Souza — Programador Web, Estudante e Criador de Jogos</title>
-<meta name="description" content="Eric Faustino de Souza: estudante na Universidade de Aveiro, programador web e criador de jogos. À procura de estágio em 2027.">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#050708">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏠</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#050708;--card:#0e1315;--line:#1c2528;--ink:#eef3f2;--mute:#8fa09d;--a:#7cf0c9;--b:#ffd166}
-@media(prefers-color-scheme:light){:root:not([data-t="dark"]){--bg:#f6faf9;--card:#fff;--line:#dbe6e3;--ink:#0b1412;--mute:#556763;--a:#0a8f6c;--b:#b87900}}
-:root[data-t="light"]{--bg:#f6faf9;--card:#fff;--line:#dbe6e3;--ink:#0b1412;--mute:#556763;--a:#0a8f6c;--b:#b87900}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:8px}
-.w{max-width:1040px;margin:0 auto;padding:0 22px}
-nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;gap:22px;height:58px}
-nav .me{font-weight:800;text-decoration:none;margin-right:auto}
-nav .me small{color:var(--mute);font-weight:500;margin-left:6px}
-nav a:not(.me){text-decoration:none;color:var(--mute);font-size:.94rem;font-weight:500}
-nav a:not(.me):hover{color:var(--ink)}
-#t{background:none;border:1px solid var(--line);color:var(--ink);width:36px;height:36px;border-radius:50%;cursor:pointer}
-@media(max-width:680px){nav .h{display:none}}
-.hero{padding:88px 0 72px}
-.hi{color:var(--mute);font-weight:500}
-h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.04;font-weight:800;letter-spacing:-.03em;margin:14px 0 22px;max-width:15ch}
-.is{font-size:clamp(1.3rem,3vw,1.9rem);font-weight:700;min-height:1.5em}
-.is b{color:var(--a)}
-.caret{display:inline-block;width:3px;height:1.1em;background:var(--b);vertical-align:-.15em;margin-left:3px;animation:bl 1s steps(1) infinite}
-@keyframes bl{50%{opacity:0}}
-.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.pill{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 16px;font-size:.92rem;text-decoration:none}
-a.pill:hover{border-color:var(--a)}
-.live{color:var(--a);font-variant-numeric:tabular-nums}
-.sec{padding:68px 0;border-top:1px solid var(--line)}
-.k{color:var(--mute);font-size:.95rem;font-weight:500}
-h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;margin:4px 0 30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s}
-.c:hover{border-color:var(--a)}
-.c .e{font-size:2rem;line-height:1}
-.c .st{color:var(--b);font-size:.85rem;font-weight:700}
-.c h3{font-size:1.3rem;font-weight:800}
-.c p{color:var(--mute);font-size:.96rem}
-.c .tg{margin-top:auto;padding-top:6px;color:var(--mute);font-size:.84rem}
-.c a.go{color:var(--a);font-weight:700;text-decoration:none;font-size:.94rem}
-.me-list{list-style:none;padding:0;display:grid;gap:14px;max-width:62ch}
-.me-list li{display:flex;gap:16px;align-items:flex-start}
-.me-list .e{font-size:1.6rem;width:2rem;flex:none;text-align:center;line-height:1.3}
-.me-list small{display:block;color:var(--mute);font-size:.92rem}
-.tl{list-style:none;padding:0;margin-top:34px;border-left:2px solid var(--line);margin-left:8px;max-width:70ch}
-.tl li{position:relative;padding:0 0 26px 26px}
-.tl li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--b)}
-.tl time{color:var(--mute);font-size:.88rem}
-.tl h3{font-size:1.1rem;font-weight:700}
-.tl p{color:var(--mute);font-size:.95rem}
-.sk{display:flex;flex-wrap:wrap;gap:8px;max-width:70ch}
-.sk span{border:1px solid var(--line);background:var(--card);padding:5px 14px;border-radius:10px;font-size:.92rem}
-.sk span:hover{border-color:var(--a);color:var(--a)}
-.say{font-size:clamp(1.9rem,5vw,3.2rem);font-weight:800}
-.say+p{color:var(--mute);margin:8px 0 22px}
-footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:.88rem}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eric Souza</title>
+  <meta name="description" content="Eric Souza — estudante na Universidade de Aveiro, programador web e criador de jogos.">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Eric Souza — Portfólio">
+  <meta property="og:description" content="Eric Faustino de Souza — estudante na Universidade de Aveiro, programador web e criador de jogos.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/baixados.jpg">
+  <meta property="og:url" content="https://ellerquiller.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Eric Souza — Portfólio">
+  <meta name="twitter:description" content="Eric Faustino de Souza — estudante na Universidade de Aveiro, programador web e criador de jogos.">
+  <meta name="twitter:image" content="img/baixados.jpg">
+  <link rel="icon" href="img/profile-icon.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#14070d; --fg:#fff1f5; --muted:rgba(255,228,236,.72); --muted2:rgba(255,200,216,.52);
+      --line:rgba(255,140,170,.22); --line2:rgba(255,140,170,.12);
+      --accent:#ff5f8f; --accent2:#c9184a; --accent3:#ff8fab;
+      --font-sans:'Geist',ui-sans-serif,system-ui,sans-serif; --font-mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:96px}
+    body{min-height:100vh;color:var(--fg);font-family:var(--font-sans);line-height:1.5;-webkit-font-smoothing:antialiased;background:var(--bg);overflow-x:hidden}
+    body::before{content:"";position:fixed;inset:0;z-index:-2;background:url('img/baixados.jpg') center/cover no-repeat;filter:saturate(1.05) brightness(.38);transform:scale(1.02)}
+    body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1200px 700px at 15% 10%, rgba(255,72,120,.16), transparent 60%),radial-gradient(900px 600px at 85% 15%, rgba(120,10,40,.32), transparent 55%),linear-gradient(180deg, rgba(20,5,12,.28) 0%, rgba(20,5,12,.68) 45%, rgba(12,4,8,.86) 100%)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+    .screen-frame{position:fixed;inset:0;pointer-events:none;z-index:60;border:2px solid rgba(255,200,216,.55);border-radius:20px;box-shadow:0 0 0 24px rgba(40,8,20,.45)}
+    .container{width:100%;max-width:72rem;margin:0 auto;position:relative;z-index:20}
+    .frame{border:1px solid var(--line);border-radius:20px;padding:0 4px;background:rgba(30,7,17,.22);overflow:hidden}
+    @media (max-width:1279px){.frame{border-left:0;border-right:0;border-radius:20px;padding:0}}
+    .section{background:linear-gradient(180deg,rgba(34,8,19,.5) 0%, rgba(20,6,12,.68) 100%)}
+
+    /* Hover-reveal nav */
+    .topnav{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;justify-content:center;padding-top:10px;pointer-events:none}
+    .topnav-shell{pointer-events:auto;position:relative;display:flex;flex-direction:column;align-items:center}
+    .topnav-dot{width:46px;height:14px;border-radius:999px;background:rgba(255,236,242,.92);box-shadow:0 4px 18px rgba(0,0,0,.28),0 0 0 1px rgba(255,150,180,.35);cursor:pointer;transition:.25s;position:relative}
+    .topnav-dot::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:4px;border-radius:4px;background:rgba(90,16,40,.45);transform:translate(-50%,-50%)}
+    .topnav-inner{margin-top:8px;display:flex;align-items:center;gap:2px;background:rgba(255,236,242,.95);color:#2a0916;border-radius:1rem;padding:.65rem .8rem;box-shadow:0 12px 35px rgba(0,0,0,.32);backdrop-filter:blur(10px);opacity:0;transform:translateY(-10px) scale(.98);pointer-events:none;transition:opacity .25s,transform .25s;max-width:calc(100vw - 24px);overflow:auto}
+    .topnav-shell:hover .topnav-inner,.topnav-shell:focus-within .topnav-inner{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+    .topnav-shell:hover .topnav-dot,.topnav-shell:focus-within .topnav-dot{background:#fff;transform:scale(1.04)}
+    .topnav a{font-size:.78rem;font-weight:600;padding:.45rem .7rem;border-radius:.6rem;color:rgba(42,9,22,.78);transition:.2s;white-space:nowrap}
+    .topnav a:hover,.topnav a:focus-visible{background:rgba(90,16,40,.1);color:#2a0916;outline:none}
+    .topnav .brand{font-weight:800;color:#2a0916;padding-right:.9rem;margin-right:.25rem;border-right:1px solid rgba(90,16,40,.15)}
+    .lang-btn{margin-left:.25rem;padding:.45rem .65rem;border-radius:.6rem;font-size:.74rem;font-weight:800;background:rgba(90,16,40,.08);color:#2a0916;border:1px solid rgba(90,16,40,.12)}
+    .lang-btn:hover,.lang-btn:focus-visible{background:rgba(90,16,40,.14);outline:none}
+    @media (max-width:720px){.topnav-inner{gap:0;padding:.5rem}.topnav a{padding:.45rem .55rem;font-size:.74rem}.hide-sm{display:none}.lang-btn{padding:.4rem .5rem}}
+
+    /* Academic highlight */
+    .edu-feature{margin-top:1rem;padding:1.4rem;border-radius:16px;border:1px solid rgba(255,120,160,.34);background:linear-gradient(135deg,rgba(90,16,40,.45),rgba(40,10,22,.35));box-shadow:0 14px 40px rgba(201,24,74,.12), inset 0 1px 0 rgba(255,255,255,.04);position:relative;overflow:hidden}
+    .edu-feature::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#ff5f8f,#ffbfd2,#ff5f8f)}
+    .edu-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+    .edu-logo-wrap{flex:none;width:132px;max-width:34vw;padding:.5rem .65rem;border-radius:12px;background:rgba(255,228,236,.06);border:1px solid rgba(255,145,175,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+    .edu-logo{width:100%;height:auto;display:block;object-fit:contain;filter:brightness(0) invert(.95) sepia(.15) saturate(.7) hue-rotate(300deg) drop-shadow(0 4px 12px rgba(0,0,0,.18));opacity:.95}
+    .edu-badge{display:inline-flex;align-items:center;gap:.45rem;padding:.35rem .7rem;border-radius:999px;background:rgba(255,95,143,.16);border:1px solid rgba(255,120,160,.28);color:#ffdbe7;font-size:.75rem;font-weight:700;font-family:var(--font-mono);letter-spacing:.04em;text-transform:uppercase}
+    .edu-badge .dot{width:8px;height:8px;border-radius:50%;background:#ff6b9a;box-shadow:0 0 0 4px rgba(255,107,154,.18)}
+    .edu-feature h3{margin-top:.85rem;font-size:1.45rem;line-height:1.25;font-weight:800;color:#fff}
+    .edu-feature .school{margin-top:.35rem;color:#ffbfd2;font-weight:600}
+    .edu-feature p{margin-top:.75rem;color:rgba(255,230,238,.78);line-height:1.7;max-width:52rem}
+    @media (max-width:640px){.edu-top{flex-direction:column-reverse;align-items:flex-start}.edu-logo-wrap{width:120px}}
+    .edu-grid{margin-top:1rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+    .edu-stat{padding:.85rem;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,145,175,.12)}
+    .edu-stat .k{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,190,210,.62)}
+    .edu-stat .v{margin-top:.25rem;font-size:.95rem;font-weight:700;color:#fff}
+    @media (max-width:720px){.edu-grid{grid-template-columns:1fr}}
+
+    /* Banner */
+    .banner{height:18rem;border-radius:1rem;position:relative;overflow:hidden;margin:12px 12px 0;
+      background:radial-gradient(900px 300px at 20% 0%, rgba(255,95,143,.22), transparent 60%),radial-gradient(600px 280px at 80% 30%, rgba(201,24,74,.22), transparent 60%),linear-gradient(180deg, rgba(60,12,30,.35), rgba(20,6,12,.2));
+      border:1px solid rgba(255,150,180,.14);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+    .banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,5,12,.05) 0%,rgba(20,5,12,.0) 40%,rgba(20,5,12,.35) 100%);pointer-events:none}
+    .banner-scene{position:absolute;inset:0;overflow:hidden}
+    .sae360{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;filter:saturate(1.02) contrast(1.02) drop-shadow(0 18px 40px rgba(0,0,0,.35));transform:scale(1.01)}
+    .banner-glow{position:absolute;inset:0;background:radial-gradient(60% 70% at 65% 50%, rgba(255,95,143,.18), transparent 70%);pointer-events:none}
+    @media (max-width:640px){.banner{height:12.5rem;margin:10px 10px 0;border-radius:.9rem}.sae360{object-position:center 30%}}
+
+    .profile-wrap{padding:0 1.5rem 5.5rem;position:relative}
+    .hero-sae{position:absolute;top:.5rem;right:1.5rem;width:160px;height:auto;pointer-events:none;filter:drop-shadow(0 10px 24px rgba(0,0,0,.28));z-index:3}
+    @media (max-width:640px){.profile-wrap{padding:0 1rem 4.5rem}.hero-sae{width:100px;top:.25rem;right:.5rem;opacity:.95}}
+    .avatar-ring{margin-top:-72px;width:fit-content;padding:8px;border-radius:999px;background:linear-gradient(180deg,rgba(45,10,24,.95),rgba(26,7,15,.95));box-shadow:0 0 0 1px rgba(255,140,170,.18);position:relative;z-index:2}
+    @media (max-width:640px){.avatar-ring{margin:-52px auto 0;padding:6px}}
+    .avatar{width:136px;height:136px;border-radius:999px;background:linear-gradient(135deg,#7a1736,#ff5f8f);display:grid;place-items:center;font-size:3rem;font-weight:800;color:#fff;box-shadow:0 20px 45px rgba(0,0,0,.45),0 0 0 1px rgba(255,180,200,.2) inset;position:relative}
+    .avatar-photo{width:100%;height:100%;object-fit:cover;border-radius:999px;display:block}
+    .avatar-speech{position:absolute;left:calc(100% - 58px);bottom:42%;width:210px;max-width:36vw;height:auto;pointer-events:none;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35));transform-origin:10% 80%;opacity:0;animation:speechIn .7s cubic-bezier(.2,.9,.2,1) .25s forwards}
+    @keyframes speechIn{0%{opacity:0;transform:translateY(10px) scale(.92) rotate(-2deg)}60%{opacity:1;transform:translateY(-2px) scale(1.02) rotate(1deg)}100%{opacity:1;transform:translateY(0) scale(1) rotate(6deg)}}
+    @media (max-width:640px){.avatar{width:100px;height:100px;font-size:2.2rem}.avatar-speech{left:45%;bottom:62%;width:145px;max-width:46vw}}
+    .status{position:absolute;bottom:12px;left:calc(100% - 42px);background:rgba(52,10,26,.92);color:#fff;border-radius:999px;height:40px;padding:0 14px 0 10px;display:flex;align-items:center;gap:8px;font-size:.875rem;font-weight:500;box-shadow:0 0 0 1px rgba(255,140,170,.25),0 8px 20px rgba(0,0,0,.35);white-space:nowrap;backdrop-filter:blur(8px)}
+    .status-dot{width:10px;height:10px;border-radius:50%;background:#ff6b9a;box-shadow:0 0 0 3px rgba(255,107,154,.22)}
+    @media (max-width:640px){.status{left:50%;transform:translateX(-50%);bottom:-18px}}
+
+    .hero-text{margin-top:.75rem;font-family:var(--font-mono)}
+    @media (max-width:640px){.hero-text{text-align:center;margin-top:1.6rem}}
+    .name-row{display:flex;align-items:center;gap:.5rem}
+    @media (max-width:640px){.name-row{justify-content:center}}
+    h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.1;font-weight:800;color:#fff;letter-spacing:-.03em;text-shadow:0 0 40px rgba(255,95,143,.12)}
+    .subtitle{margin-top:.4rem;color:var(--muted);font-size:1rem}
+    .bio{margin-top:1rem;max-width:44rem;font-family:var(--font-sans);font-size:1rem;line-height:1.75;color:rgba(255,235,242,.8)}
+    @media (max-width:640px){.bio{font-size:.93rem}}
+
+    /* Hero entrance animation */
+    .hero-fade{opacity:0;animation:heroFadeIn .9s cubic-bezier(.2,.8,.2,1) forwards}
+    .hero-fade.delay-1{animation-delay:.15s}
+    .hero-fade.delay-2{animation-delay:.35s}
+    .hero-fade.delay-3{animation-delay:.55s}
+    @keyframes heroFadeIn{0%{opacity:0;transform:translateY(18px)}100%{opacity:1;transform:translateY(0)}}
+    .actions{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem}
+    @media (max-width:640px){.actions{justify-content:center}}
+    .cv-action{margin-top:2rem;display:flex;justify-content:flex-end;width:100%}
+    .cv-action .btn{font-size:.875rem;font-weight:700;padding:.72rem 1.25rem}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.25rem;border-radius:.65rem;font-size:.875rem;font-weight:700;transition:.2s;border:1px solid transparent}
+    .btn-primary{background:linear-gradient(180deg,#ff7099,#e83f72);color:#fff;box-shadow:0 10px 28px rgba(232,63,114,.3)}.btn-primary:hover{filter:brightness(1.07);transform:translateY(-1px)}
+    .btn-secondary{background:rgba(255,255,255,.04);color:#fff;border-color:rgba(255,150,180,.28);backdrop-filter:blur(4px)}.btn-secondary:hover{background:rgba(255,120,160,.12);border-color:rgba(255,150,180,.45);transform:translateY(-1px)}
+    .btn svg{width:16px;height:16px;flex:none}
+
+    /* Sections */
+    .sec{margin-top:2.5rem;scroll-margin-top:5rem}
+    #activities{position:relative;padding-bottom:0;margin-bottom:0;overflow:visible}
+    .sec-head{display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem}
+    .sec-head::before{content:"";width:5px;height:2rem;border-radius:5px;background:linear-gradient(180deg,#ff85a8,#c9184a);box-shadow:0 0 16px rgba(255,95,143,.5);flex:none}
+    .sec-head h2{font-size:clamp(1.7rem,3.2vw,2.25rem);line-height:1.1;font-weight:800;letter-spacing:-.02em;background:linear-gradient(92deg,#fff5f8 0%,#ffbfd2 40%,#ff6b95 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 20px rgba(255,95,143,.12))}
+    .sec-line{flex:1;height:1px;background:linear-gradient(90deg,rgba(255,140,170,.35),rgba(255,140,170,0))}
+
+    .exp-item{margin-top:1.25rem;padding:1.35rem;border:1px solid rgba(255,145,175,.14);border-radius:16px;background:linear-gradient(180deg,rgba(58,12,30,.34),rgba(34,8,19,.2));box-shadow:0 8px 30px rgba(0,0,0,.12)}
+    .exp-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 1.5rem;align-items:flex-start}
+    .exp-left{display:flex;gap:1rem;align-items:center;min-width:0}
+    .exp-logo{width:58px;height:58px;border-radius:.75rem;background:linear-gradient(135deg,rgba(255,95,143,.25),rgba(90,16,40,.55));border:1px solid rgba(255,150,180,.22);display:grid;place-items:center;font-size:1.3rem;font-weight:800;flex:none;color:#ffdbe7;overflow:hidden}
+    .exp-logo img{width:100%;height:100%;object-fit:cover;display:block}
+    .exp-role{font-size:1rem;color:rgba(255,230,238,.82);margin-top:.25rem}
+    .exp-meta{text-align:right;color:var(--muted2);font-size:.93rem}
+    @media (max-width:640px){.exp-meta{text-align:left}}
+    .pill{display:inline-flex;align-items:center;gap:.375rem;padding:.2rem .6rem;border-radius:.375rem;background:rgba(255,95,143,.14);color:#ffd7e4;font-size:.75rem;border:1px solid rgba(255,95,143,.2);font-weight:600}
+    .pill-dot{width:6px;height:6px;border-radius:50%;background:#ff7aa3}
+    .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}
+    .tag{display:inline-flex;align-items:center;padding:.4rem .75rem;border-radius:.5rem;border:1px solid rgba(255,145,175,.16);background:rgba(255,255,255,.03);font-size:.83rem;font-weight:500;color:#fff2f6}
+    .bullets{margin-top:1rem;padding-left:1.1rem;color:rgba(255,228,236,.74);display:grid;gap:.5rem;font-size:.94rem}
+
+    /* Projects */
+    .proj-grid{margin-top:1rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    @media (max-width:800px){.proj-grid{grid-template-columns:1fr}}
+    .proj{border:1px solid rgba(255,145,175,.16);background:linear-gradient(180deg,rgba(60,12,31,.38),rgba(28,7,16,.26));border-radius:16px;padding:1.35rem;display:flex;flex-direction:column;gap:.65rem;transition:border-color .2s,transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+    .proj::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(255,95,143,.7),transparent);opacity:.5;transition:.2s}
+    .proj:hover{border-color:rgba(255,120,160,.4);transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.25)}
+    .proj:hover::before{opacity:1}
+    .proj .kicker{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#ff9ebb;font-weight:600}
+    .proj h3{font-size:1.35rem;font-weight:700;color:#fff}
+    .proj p{color:rgba(255,228,236,.72);font-size:.94rem;line-height:1.65}
+    .proj .stack{margin-top:auto;padding-top:.25rem;font-family:var(--font-mono);font-size:.75rem;color:rgba(255,190,210,.62)}
+    .proj .go{margin-top:.5rem;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;align-self:flex-start;padding:.65rem 1rem;border-radius:.6rem;background:linear-gradient(180deg,rgba(255,95,143,.22),rgba(201,24,74,.18));border:1px solid rgba(255,120,160,.35);color:#fff;font-size:.875rem;font-weight:700;transition:.2s;box-shadow:0 4px 16px rgba(201,24,74,.12)}
+    .proj .go:hover,.proj .go:focus-visible{background:linear-gradient(180deg,#ff7099,#e83f72);border-color:transparent;color:#fff;transform:translateY(-1px);box-shadow:0 8px 24px rgba(232,63,114,.3);outline:none}
+    .proj .go svg{width:16px;height:16px;flex:none}
+    .proj-icon{width:34px;height:34px;object-fit:cover;border-radius:8px;filter:drop-shadow(0 4px 12px rgba(0,0,0,.3));flex:none}
+    .proj-head{display:flex;align-items:center;gap:.5rem}
+
+    /* Skills */
+    .skills-wrap{margin-top:1rem}
+    .skill-group{margin-bottom:1.75rem}
+    .skill-group:last-child{margin-bottom:0}
+    .skill-group h3{text-align:center;font-family:var(--font-mono);font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;color:#ffafc4;margin-bottom:.9rem;font-weight:700}
+    .skill-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:.85rem}
+    .skill-card{width:104px;min-height:104px;padding:.9rem .5rem;border-radius:14px;border:1px solid rgba(255,145,175,.14);background:linear-gradient(180deg,rgba(60,12,31,.32),rgba(30,8,18,.22));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;transition:.2s;text-align:center}
+    .skill-card:hover{transform:translateY(-3px);border-color:rgba(255,120,160,.4);background:linear-gradient(180deg,rgba(80,16,40,.38),rgba(40,10,22,.28));box-shadow:0 10px 24px rgba(0,0,0,.2)}
+    .skill-card img{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
+    .skill-card span{font-size:.76rem;font-weight:600;color:rgba(255,240,245,.92);line-height:1.2}
+    @media (max-width:640px){.skill-card{width:92px;min-height:96px}.skill-card img{width:34px;height:34px}}
+
+    /* Activities */
+    .activity-group{margin-top:1.75rem}
+    .activity-group h3{font-family:var(--font-mono);font-size:.9rem;text-transform:uppercase;letter-spacing:.2em;color:#ffafc4;font-weight:800}
+    .timeline{list-style:none;margin-top:1.25rem;margin-left:.375rem;position:relative}
+    .timeline::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(180deg,rgba(255,145,175,.35),rgba(255,145,175,.08))}
+    .timeline li{position:relative;padding:0 0 1.75rem 1.5rem}
+    .timeline li:last-child{padding-bottom:0}
+    .timeline li::before{content:"";position:absolute;left:-5px;top:7px;width:10px;height:10px;border-radius:50%;border:1px solid rgba(255,150,185,.7);background:#2a0a17;box-shadow:0 0 0 4px rgba(255,95,143,.1)}
+    .timeline time{font-size:.82rem;color:rgba(255,190,210,.7);font-family:var(--font-mono);font-weight:600}
+    .timeline h4{font-size:1.12rem;font-weight:700;color:rgba(255,242,246,.96);margin-top:.18rem}
+    .timeline p{font-size:.95rem;color:rgba(255,220,230,.78);margin-top:.28rem;line-height:1.7}
+    
+    /* Imagem Sae sobreposta ao canto inferior direito do Percurso */
+    .activities-sae{position:absolute;right:0;bottom:0;width:min(200%,1000px);max-height:88vh;height:auto;object-fit:contain;filter:drop-shadow(0 24px 56px rgba(0,0,0,.55));transform:translateX(26%) translateY(22px);transform-origin:bottom right;pointer-events:none;user-select:none;z-index:-1}
+    @media (max-width:980px){.activities-sae{width:min(145%,640px);max-height:none;transform:none;bottom:0;right:50%;transform:translateX(50%) translateY(0)}}
+    .timeline::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(180deg,rgba(255,145,175,.35),rgba(255,145,175,.08))}
+    .timeline li{position:relative;padding:0 0 1.75rem 1.5rem}
+    .timeline li:last-child{padding-bottom:0}
+    .timeline li::before{content:"";position:absolute;left:-5px;top:7px;width:10px;height:10px;border-radius:50%;border:1px solid rgba(255,150,185,.7);background:#2a0a17;box-shadow:0 0 0 4px rgba(255,95,143,.1)}
+    .timeline time{font-size:.75rem;color:rgba(255,190,210,.58);font-family:var(--font-mono)}
+    .timeline h4{font-size:1.02rem;font-weight:600;color:rgba(255,242,246,.96);margin-top:.15rem}
+    .timeline p{font-size:.875rem;color:rgba(255,220,230,.64);margin-top:.25rem;line-height:1.6}
+
+    .contact{padding:2.5rem 0 1rem;position:relative;z-index:2;margin-top:0}
+    .contact .big{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;letter-spacing:-.03em;background:linear-gradient(92deg,#fff,#ffbfd2 55%,#ff6b95);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .contact .lead{margin:.75rem 0 1.5rem;color:rgba(255,225,234,.66);max-width:42rem;font-size:1rem;line-height:1.7}
+    .contact-wrap{margin-top:1rem}
+    .contact-main{min-width:0}
+    .contact-links{display:flex;flex-wrap:wrap;gap:.75rem}
+    .btn-icon{width:20px;height:20px;flex:none;object-fit:contain}
+    .icon-invert{filter:invert(1)}
+
+    .footer{position:relative;z-index:61;border-top:1px solid rgba(255,145,175,.18);background:rgba(30,7,17,.5);padding:0 2rem;height:64px;display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.875rem;color:rgba(255,235,242,.82);overflow:visible;border-radius:0 0 20px 20px}
+    @media (max-width:640px){.footer{padding:0 .75rem;height:56px}}
+    .socials{display:flex;gap:1rem;align-items:center}
+    .socials a{opacity:.8;transition:.2s}.socials a:hover{opacity:1;color:#fff}
+    .socials svg{width:20px;height:20px;fill:currentColor}
+
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+    /* Card entrance animation */
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .reveal-delay-1{transition-delay:.1s}
+    .reveal-delay-2{transition-delay:.2s}
+    .reveal-delay-3{transition-delay:.3s}
+
+    /* Loading screen */
+    .loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;align-items:center;justify-content:center;transition:opacity .7s ease;pointer-events:auto}
+    .loader.done{opacity:0;pointer-events:none}
+    .loader-box{text-align:center}
+    .loader-name{font-family:var(--font-mono);font-size:.8rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#fff;text-indent:.3em;text-shadow:0 0 24px rgba(255,95,143,.45)}
+    .loader-ring{width:58px;height:58px;margin:1.6rem auto 0;border-radius:50%;border:2px solid rgba(255,95,143,.14);border-top-color:#ff5f8f;border-bottom-color:#c9184a;animation:loaderSpin 1s cubic-bezier(.7,.4,.3,1) infinite}
+    @keyframes loaderSpin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+  </style>
 </head>
 <body>
-<nav><div class="w">
-  <a class="me" href="#top">Eric Souza<small>@ellerquiller</small></a>
-  <a class="h" href="#recente">Projetos</a><a class="h" href="#quem">Quem sou eu</a><a class="h" href="#percurso">Percurso</a><a href="#ola">Contacto</a>
-  <button id="t" aria-label="Alternar tema claro ou escuro">◐</button>
-</div></nav>
-
-<main id="top">
-<section class="hero"><div class="w">
-  <p class="hi">Olá, sou o Eric · @ellerquiller</p>
-  <h1>Aqui guardo o que vou construindo.</h1>
-  <p class="is">Sou <b id="role">Programador Web</b><span class="caret"></span></p>
-  <div class="pills">
-    <span class="pill">📍 Ílhavo · agora são <span class="live" id="clock">--:--</span></span>
-    <span class="pill">🎓 CTeSP @ Universidade de Aveiro</span>
-    <span class="pill">🔎 Estágio curricular em 2027</span>
+  <div class="screen-frame" aria-hidden="true"></div>
+  <div class="loader" id="loader" role="status" aria-label="Carregamento">
+    <div class="loader-box">
+      <div class="loader-name">Eric Souza</div>
+      <div class="loader-ring" aria-hidden="true"></div>
+    </div>
   </div>
-</div></section>
 
-<section class="sec" id="recente"><div class="w">
-  <p class="k">O que tenho feito</p><h2>Projetos</h2>
-  <div class="grid">
-    <article class="c"><span class="e">🏕️</span><span class="st">No ar</span><h3>Retaguarda</h3><p>Plataforma comunitária com notícias locais e um sistema de perdidos e achados. Full-stack, base de dados na cloud e deploy contínuo.</p><span class="tg">Next.js · Tailwind · Supabase · Vercel</span><a class="go" href="https://retaguarda.vercel.app" target="_blank" rel="noopener">Abrir retaguarda.vercel.app</a></article>
-    <article class="c"><span class="e">🌲</span><span class="st">Prova de Aptidão · 18 valores</span><h3>The Silent</h3><p>Jogo de terror cooperativo para 2 a 4 jogadores, com um inimigo de IA que muda de alvo. Salas por código e sincronização com Photon.</p><span class="tg">Unity · C# · Photon PUN</span></article>
-    <article class="c"><span class="e">🤖</span><span class="st">Pessoal</span><h3>Luna</h3><p>Assistente virtual que corre no meu computador: modelo de linguagem rápido, voz sintetizada e um avatar animado em tempo real.</p><span class="tg">Python · Groq API · Edge TTS · VTuber Studio</span></article>
-    <article class="c"><span class="e">🏫</span><span class="st">Em equipa</span><h3>EADOX</h3><p>Sistema de gestão de assiduidade escolar: presenças, faltas e uma base de dados relacional bem modelada.</p><span class="tg">PHP · MySQL · HTML/CSS · Git</span></article>
-    <article class="c"><span class="e">📰</span><span class="st">Erasmus+ · já não está ativo</span><h3>Notícias de Córdoba</h3><p>Feito no estágio em Espanha: agrega notícias por categoria e mostra temperatura e hora, com duas APIs. A API gratuita acabou.</p><span class="tg">HTML · CSS · JavaScript · APIs REST</span></article>
-  </div>
-</div></section>
+  <nav class="topnav" aria-label="Principal">
+    <div class="topnav-shell">
+      <div class="topnav-dot" aria-hidden="true"></div>
+      <div class="topnav-inner">
+        <a class="brand" href="#top">Eric Souza</a>
+        <a href="#experience" data-i18n="nav.experience">Experiência</a>
+        <a href="#projects" data-i18n="nav.projects">Projetos</a>
+        <a href="#skills" class="hide-sm" data-i18n="nav.skills">Skills</a>
+        <a href="#activities" class="hide-sm" data-i18n="nav.activities">Atividades</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+        <button class="lang-btn" id="lang-toggle" type="button" aria-label="Mudar idioma">EN</button>
+      </div>
+    </div>
+  </nav>
 
-<section class="sec" id="quem"><div class="w">
-  <p class="k">Sobre mim</p><h2>Quem sou eu?</h2>
-  <ul class="me-list">
-    <li><span class="e">🎓</span><span>Estudante do 2.º ano de Informática e Comunicação Organizacional no ISCA-UA<small>CTeSP na Universidade de Aveiro, a viver em Ílhavo</small></span></li>
-    <li><span class="e">💻</span><span>Programador web, de PHP e Next.js a bases de dados<small>Curso profissional de Programação com 16 valores, e 17 a 19 em POO, estruturas de dados e redes</small></span></li>
-    <li><span class="e">🎮</span><span>Criador de jogos nas horas vagas<small>O meu jogo multiplayer The Silent foi a Prova de Aptidão Profissional</small></span></li>
-    <li><span class="e">🌍</span><span>Já estagiei em dois países<small>Mindera School, em Aveiro, e Erasmus+ em Córdoba, Espanha</small></span></li>
-    <li><span class="e">🔧</span><span>Gosto de abrir computadores<small>Diagnóstico, reparação e montagem de hardware</small></span></li>
-  </ul>
-  <ul class="tl" id="percurso" aria-label="Percurso">
-    <li><time>2025 a 2027</time><h3>CTeSP Informática e Comunicação Organizacional</h3><p>ISCA-UA. Web, bases de dados, ERP Odoo. Estágio em 2027.</p></li>
-    <li><time>Jun a jul 2025</time><h3>Estágio Erasmus+ na Academia Main()</h3><p>Córdoba. Aplicação web com APIs, em ambiente internacional.</p></li>
-    <li><time>2024 e 2025</time><h3>Estágios na Mindera School</h3><p>Testes de software, relatórios de bugs e um projeto próprio.</p></li>
-    <li><time>Até jul 2025</time><h3>Curso Profissional de Gestão e Programação de Sistemas Informáticos</h3><p>Agrupamento de Escolas de Ílhavo. 600 horas de formação em contexto de trabalho.</p></li>
-  </ul>
-  <div class="sk" aria-label="Competências">
-    <span>Next.js</span><span>JavaScript</span><span>PHP</span><span>Python</span><span>C#</span><span>SQL</span><span>MySQL</span><span>PostgreSQL</span><span>Supabase</span><span>Tailwind</span><span>Unity</span><span>Git</span><span>Linux</span><span>Windows Server</span><span>Odoo</span><span>QA</span>
-  </div>
-</div></section>
+  <main id="top" class="container">
+    <div class="frame">
+      <section class="section">
+        <div class="banner">
+          <div class="banner-scene">
+            <video class="sae360" autoplay muted loop playsinline preload="auto" poster="img/itoshi-sae-360-poster.jpg" aria-hidden="true">
+              <source src="img/itoshi-sae-360.webm" type="video/webm">
+              <source src="img/itoshi-sae-360.mp4" type="video/mp4">
+            </video>
+            <div class="banner-glow" aria-hidden="true"></div>
+          </div>
+        </div>
 
-<section class="sec" id="ola"><div class="w">
-  <p class="k">Diz olá</p>
-  <p class="say">Deixa um 👋</p>
-  <p>Procuro um estágio em desenvolvimento web na região de Aveiro em 2027. Se tens um projeto ou uma vaga, fala comigo.</p>
-  <div class="pills">
-    <a class="pill" href="https://www.linkedin.com/in/eric-faustino-de-souza-0229b9435/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="pill" href="https://github.com/ellerquiller" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></section>
-</main>
-<footer><div class="w">Eric Faustino de Souza · Ílhavo · <span id="y"></span></div></footer>
+        <div class="profile-wrap">
+          <div class="avatar-ring">
+            <div class="avatar" aria-label="Eric Souza">
+              <img class="avatar-photo" src="img/profile-icon.jpg" alt="Eric Souza">
+              <div class="status"><span class="status-dot"></span><span data-i18n="hero.status">Aberto a estágio 2027</span></div>
+              <img class="avatar-speech" src="img/nah-id-larp.png?v=2" alt="" aria-hidden="true" loading="eager" decoding="async">
+            </div>
+          </div>
 
-<script>
-const roles=["Programador Web","Estudante na Universidade de Aveiro","Criador de Jogos","Estagiário Erasmus+","Curioso de IA"];
-const el=document.getElementById("role");let i=0,j=roles[0].length,del=true;
-setInterval(()=>{const r=roles[i];
-  if(del){j--;if(j<=0){del=false;i=(i+1)%roles.length;j=0}}
-  else{j++;if(j>=roles[i].length)del=true}
-  el.textContent=roles[i].slice(0,j)},70);
-const clk=document.getElementById("clock");
-const tick=()=>clk.textContent=new Date().toLocaleTimeString("pt-PT",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Lisbon"});
-tick();setInterval(tick,15000);
-document.getElementById("t").onclick=()=>{const r=document.documentElement;const dark=getComputedStyle(r).getPropertyValue("--bg").trim()==="#050708";r.dataset.t=dark?"light":"dark"};
-document.getElementById("y").textContent=new Date().getFullYear();
-</script>
+          <div class="hero-text">
+            <div class="name-row"><h1 class="hero-fade delay-1" data-i18n="hero.name">Eric Souza</h1></div>
+            <p class="subtitle hero-fade delay-2" data-i18n="hero.subtitle">Programador Web · Estudante · Criador de Jogos</p>
+            <p class="bio hero-fade delay-3" data-i18n="hero.bio">Sou o Eric Souza. Estudo Informática e Comunicação Organizacional no ISCA-UA (Universidade de Aveiro) e gosto de construir coisas que funcionam de verdade — de sites e sistemas de gestão a jogos e assistentes com IA.</p>
+          </div>
+
+          <img class="hero-sae" src="img/sae-animate-sway.gif?v=2" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <div class="actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/eric-faustino-de-souza-0229b9435/" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-secondary" href="#contact">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+              <span data-i18n="hero.contact">Contacto</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/ellerquiller" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              GitHub
+            </a>
+          </div>
+          <div class="cv-action">
+            <a class="btn btn-secondary" href="img/CV-Eric-Faustino.pdf?v=2" download>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Baixar CV
+            </a>
+          </div>
+
+          <section id="experience" class="sec">
+            <div class="sec-head"><h2 data-i18n="sec.experience">Experiência</h2><div class="sec-line"></div></div>
+            <div class="exp-item">
+              <div class="exp-top">
+                <div class="exp-left">
+                  <div class="exp-logo"><img src="img/mindera-school.jpg" alt="Mindera School"></div>
+                  <div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.5rem"><a href="https://school.mindera.com/" target="_blank" rel="noopener noreferrer" style="font-size:1.25rem;font-weight:700;color:#fff;text-decoration:none">Mindera School</a><span class="pill"><span class="pill-dot"></span>Concluído</span></div>
+                    <p class="exp-role">Estagiário de Software / QA</p>
+                  </div>
+                </div>
+                <div class="exp-meta"><p>2024 – 2025</p><p style="margin-top:.25rem">Aveiro, Portugal</p></div>
+              </div>
+              <h4 style="margin-top:1.25rem;font-size:1rem;font-weight:700;color:#fff">Tecnologias</h4>
+              <div class="tags"><span class="tag">Testes de Software</span><span class="tag">Relatórios de Bugs</span><span class="tag">Git</span><span class="tag">Trabalho em equipa</span></div>
+              <ul class="bullets">
+                <li>Participei em testes de software, escrita de relatórios de bugs e desenvolvimento de um projeto próprio.</li>
+                <li>Colaborei em ambiente profissional, aprendendo boas práticas de qualidade e comunicação técnica.</li>
+              </ul>
+            </div>
+            <div class="exp-item">
+              <div class="exp-top">
+                <div class="exp-left">
+                  <div class="exp-logo"><img src="img/academia-main.webp" alt="Academia Main()"></div>
+                  <div>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.5rem"><a href="https://academiamain.es/" target="_blank" rel="noopener noreferrer" style="font-size:1.25rem;font-weight:700;color:#fff;text-decoration:none">Academia Main()</a><span class="pill"><span class="pill-dot"></span>Erasmus+</span></div>
+                    <p class="exp-role">Estagiário Web</p>
+                  </div>
+                </div>
+                <div class="exp-meta"><p>Jun – Jul 2025</p><p style="margin-top:.25rem">Córdoba, Espanha</p></div>
+              </div>
+              <h4 style="margin-top:1.25rem;font-size:1rem;font-weight:700;color:#fff">Tecnologias</h4>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">APIs REST</span></div>
+              <ul class="bullets">
+                <li>Desenvolvi uma aplicação web que agrega notícias por categoria e mostra temperatura e hora, integrando duas APIs.</li>
+                <li>Trabalhei em ambiente internacional, reforçando autonomia e adaptação.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="projects" class="sec">
+            <div class="sec-head"><h2 data-i18n="sec.projects">Projetos</h2><div class="sec-line"></div></div>
+            <div class="proj-grid">
+              <article class="proj">
+                <div class="kicker">No ar</div>
+                <div class="proj-head" style="display:flex;align-items:center;gap:.5rem">
+                  <img class="proj-icon" src="img/retaguarda-icon.jpeg?v=1" alt="Retaguarda" loading="lazy" decoding="async">
+                  <h3>Retaguarda</h3>
+                </div>
+                <p>Plataforma comunitária com notícias locais e um sistema de perdidos e achados. Full-stack, base de dados na cloud e deploy contínuo.</p>
+                <div class="stack">Next.js · Tailwind · Supabase · Vercel</div>
+                <a class="go" href="https://retaguarda.vercel.app" target="_blank" rel="noopener noreferrer">Abrir projeto <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
+              </article>
+              <article class="proj">
+                <div class="kicker">PAP · 18 valores</div>
+                <div class="proj-head" style="display:flex;align-items:center;gap:.5rem">
+                  <img class="proj-icon" src="img/thesilent-icon.jpg?v=1" alt="The Silent" loading="lazy" decoding="async">
+                  <h3>The Silent</h3>
+                </div>
+                <p>Jogo de terror cooperativo para 2 a 4 jogadores, com um inimigo de IA que muda de alvo. Salas por código e sincronização com Photon.</p>
+                <div class="stack">Unity · C# · Photon PUN</div>
+                <span class="go" style="opacity:.72;cursor:default;pointer-events:none">Projeto académico</span>
+              </article>
+              <article class="proj">
+                <div class="kicker">Pessoal</div>
+                <div class="proj-head" style="display:flex;align-items:center;gap:.5rem">
+                  <img class="proj-icon" src="img/luna-icon.jpg?v=1" alt="Luna" loading="lazy" decoding="async">
+                  <h3>Luna</h3>
+                </div>
+                <p>Assistente virtual que corre no meu computador: modelo de linguagem rápido, voz sintetizada e um avatar animado em tempo real.</p>
+                <div class="stack">Python · Groq API · Edge TTS · VTuber Studio</div>
+                <span class="go" style="opacity:.72;cursor:default;pointer-events:none">Projeto local</span>
+              </article>
+              <article class="proj">
+                <div class="kicker">Em equipa</div>
+                <div class="proj-head" style="display:flex;align-items:center;gap:.5rem">
+                  <img class="proj-icon" src="img/eadox-icon.svg?v=1" alt="EADOX" loading="lazy" decoding="async">
+                  <h3>EADOX</h3>
+                </div>
+                <p>Sistema de gestão de assiduidade escolar: presenças, faltas e uma base de dados relacional bem modelada.</p>
+                <div class="stack">PHP · MySQL · HTML/CSS · Git</div>
+                <span class="go" style="opacity:.72;cursor:default;pointer-events:none">Projeto em equipa</span>
+              </article>
+              <article class="proj">
+                <div class="kicker">Erasmus+</div>
+                <div class="proj-head" style="display:flex;align-items:center;gap:.5rem">
+                  <img class="proj-icon" src="img/newscordoba-icon.jpg?v=1" alt="Notícias de Córdoba" loading="lazy" decoding="async">
+                  <h3>Notícias de Córdoba</h3>
+                </div>
+                <p>Feito no estágio em Espanha: agrega notícias por categoria e mostra temperatura e hora, com duas APIs.</p>
+                <div class="stack">HTML · CSS · JavaScript · APIs REST</div>
+                <span class="go" style="opacity:.72;cursor:default;pointer-events:none">Projeto de estágio</span>
+              </article>
+              <article class="proj">
+                <div class="kicker">Pessoal</div>
+                <div class="proj-head" style="display:flex;align-items:center;gap:.5rem">
+                  <img class="proj-icon" src="img/esteportifolio-icon.jpg?v=1" alt="Este Portfólio" loading="lazy" decoding="async">
+                  <h3>Este Portfólio</h3>
+                </div>
+                <p>Recriação estática inspirada no design do portfólio do Mohabbat, adaptada com a minha identidade, conteúdo e paleta visual.</p>
+                <div class="stack">HTML · CSS · JavaScript</div>
+                <a class="go" href="https://github.com/ellerquiller/ellerquiller.github.io" target="_blank" rel="noopener noreferrer">Ver repositório <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
+              </article>
+            </div>
+          </section>
+
+          <section id="skills" class="sec">
+            <div class="sec-head"><h2 data-i18n="sec.skills">Skills</h2><div class="sec-line"></div></div>
+            <div class="skills-wrap">
+              <div class="skill-group">
+                <h3>Linguagens</h3>
+                <div class="skill-grid">
+                  <div class="skill-card"><img src="img/icons/javascript.svg" alt="JavaScript"><span>JavaScript</span></div>
+                  <div class="skill-card"><img src="img/icons/php.svg" alt="PHP"><span>PHP</span></div>
+                  <div class="skill-card"><img src="img/icons/python.svg" alt="Python"><span>Python</span></div>
+                  <div class="skill-card"><img src="img/icons/csharp.svg" alt="C#"><span>C#</span></div>
+                  <div class="skill-card"><img src="img/icons/sql.svg" alt="SQL"><span>SQL</span></div>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h3>Frontend</h3>
+                <div class="skill-grid">
+                  <div class="skill-card"><img src="img/icons/nextjs.svg" alt="Next.js" style="filter:invert(1) drop-shadow(0 4px 10px rgba(0,0,0,.25))"><span>Next.js</span></div>
+                  <div class="skill-card"><img src="img/icons/react.svg" alt="React"><span>React</span></div>
+                  <div class="skill-card"><img src="img/icons/html5.svg" alt="HTML5"><span>HTML</span></div>
+                  <div class="skill-card"><img src="img/icons/css3.svg" alt="CSS3"><span>CSS</span></div>
+                  <div class="skill-card"><img src="img/icons/tailwindcss.svg" alt="Tailwind CSS"><span>Tailwind</span></div>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h3>Backend &amp; Dados</h3>
+                <div class="skill-grid">
+                  <div class="skill-card"><img src="img/icons/supabase.svg" alt="Supabase"><span>Supabase</span></div>
+                  <div class="skill-card"><img src="img/icons/mysql.svg" alt="MySQL"><span>MySQL</span></div>
+                  <div class="skill-card"><img src="img/icons/postgresql.svg" alt="PostgreSQL"><span>PostgreSQL</span></div>
+                  <div class="skill-card"><img src="img/icons/postman.svg" alt="APIs REST"><span>APIs REST</span></div>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h3>Ferramentas</h3>
+                <div class="skill-grid">
+                  <div class="skill-card"><img src="img/icons/git.svg" alt="Git"><span>Git</span></div>
+                  <div class="skill-card"><img src="img/icons/github.svg" alt="GitHub" style="filter:invert(1) drop-shadow(0 4px 10px rgba(0,0,0,.25))"><span>GitHub</span></div>
+                  <div class="skill-card"><img src="img/icons/linux.svg" alt="Linux"><span>Linux</span></div>
+                  <div class="skill-card"><img src="img/icons/windows11.svg" alt="Windows Server"><span>Windows</span></div>
+                  <div class="skill-card"><img src="img/icons/vercel.svg" alt="Vercel" style="filter:invert(1) drop-shadow(0 4px 10px rgba(0,0,0,.25))"><span>Vercel</span></div>
+                  <div class="skill-card"><img src="img/icons/unity.svg" alt="Unity" style="filter:invert(1) drop-shadow(0 4px 10px rgba(0,0,0,.25))"><span>Unity</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="activities" class="sec">
+            <div class="sec-head"><h2 data-i18n="sec.activities">Percurso Académico</h2><div class="sec-line"></div></div>
+
+            <div class="edu-feature">
+              <div class="edu-top">
+                <div>
+                  <div class="edu-badge"><span class="dot"></span><span data-i18n="edu.badge">Atual · Em curso</span></div>
+                  <h3 data-i18n="edu.title">CTeSP em Informática e Comunicação Organizacional</h3>
+                  <div class="school" data-i18n="edu.school">ISCA-UA — Universidade de Aveiro</div>
+                </div>
+                <div class="edu-logo-wrap"><img class="edu-logo" src="img/ua-logo.png?v=3" alt="Universidade de Aveiro" loading="lazy" decoding="async"></div>
+              </div>
+              <p data-i18n="edu.desc">O meu foco atual: desenvolvimento web, bases de dados, sistemas de informação e comunicação organizacional. Estou a consolidar bases fortes para entrar no mercado com experiência prática e projetos reais.</p>
+              <div class="edu-grid">
+                <div class="edu-stat"><div class="k" data-i18n="edu.k1">Período</div><div class="v" data-i18n="edu.v1">2025 – 2027</div></div>
+                <div class="edu-stat"><div class="k" data-i18n="edu.k2">Estágio</div><div class="v" data-i18n="edu.v2">Curricular em 2027</div></div>
+                <div class="edu-stat"><div class="k" data-i18n="edu.k3">Foco</div><div class="v" data-i18n="edu.v3">Web · Dados · ERP/Odoo</div></div>
+              </div>
+            </div>
+
+            <div class="activity-group">
+              <h3 data-i18n="edu.timeline">Percurso</h3>
+              <ul class="timeline">
+                <li><time>2025 – 2027</time><h4 data-i18n="tl1.t">CTeSP Informática e Comunicação Organizacional</h4><p data-i18n="tl1.d">ISCA-UA, Universidade de Aveiro. Web, bases de dados, ERP Odoo. Estágio curricular em 2027.</p></li>
+                <li><time>Jun – Jul 2025</time><h4 data-i18n="tl2.t">Estágio Erasmus+ na Academia Main()</h4><p data-i18n="tl2.d">Córdoba, Espanha. Aplicação web com APIs em ambiente internacional.</p></li>
+                <li><time>2024 – 2025</time><h4 data-i18n="tl3.t">Estágios na Mindera School</h4><p data-i18n="tl3.d">Aveiro. Testes de software, relatórios de bugs e projeto próprio.</p></li>
+                <li><time data-i18n="tl4.time">Até Jul 2025</time><h4 data-i18n="tl4.t">Curso Profissional de Gestão e Programação de Sistemas Informáticos</h4><p data-i18n="tl4.d">Agrupamento de Escolas. 600 horas de formação em contexto de trabalho.</p></li>
+              </ul>
+            </div>
+            <div class="activity-group">
+              <h3 data-i18n="edu.highlights">Destaques</h3>
+              <ul class="timeline">
+                <li><time data-i18n="hl1.time">Prova de Aptidão Profissional</time><h4 data-i18n="hl1.t">The Silent — 18 valores</h4><p data-i18n="hl1.d">Jogo de terror cooperativo multiplayer desenvolvido como PAP.</p></li>
+                <li><time data-i18n="hl2.time">Formação</time><h4 data-i18n="hl2.t">Curso Profissional — 16 valores</h4><p data-i18n="hl2.d">Notas de 17 a 19 em POO, estruturas de dados e redes.</p></li>
+                <li><time>2027</time><h4 data-i18n="hl3.t">À procura de estágio curricular</h4><p data-i18n="hl3.d">Desenvolvimento web na região de Aveiro.</p></li>
+              </ul>
+            </div>
+            <img class="activities-sae" src="img/itoshisae.png?v=2" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </section>
+
+          <section id="contact" class="sec contact">
+            <div class="sec-head"><h2 data-i18n="sec.contact">Contacto</h2><div class="sec-line"></div></div>
+            <div class="contact-wrap">
+              <div class="contact-main">
+                <p class="big" style="margin-top:.25rem" data-i18n="contact.big">Vamos conversar.</p>
+                <p class="lead" data-i18n="contact.lead">Procuro um estágio em desenvolvimento web na região de Aveiro em 2027. Se tens um projeto ou uma vaga, fala comigo.</p>
+                <div class="contact-links">
+                  <a class="btn btn-primary" href="https://www.linkedin.com/in/eric-faustino-de-souza-0229b9435/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <img class="btn-icon" src="img/icons/linkedin.svg" alt="" aria-hidden="true"> LinkedIn
+                  </a>
+                  <a class="btn btn-secondary" href="https://github.com/ellerquiller" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <img class="btn-icon icon-invert" src="img/icons/github.svg" alt="" aria-hidden="true"> GitHub
+                  </a>
+                  <a class="btn btn-secondary" href="mailto:ericfaustinosouza.comercial@gmail.com" aria-label="Enviar e-mail">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    E-mail
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+<div>© <span id="year"></span> Eric Souza</div>
+    <div style="opacity:.65;font-family:var(--font-mono);font-size:.78rem" class="hide-sm" data-i18n="footer.location">Portugal</div>
+    <div class="socials">
+      <a href="https://github.com/ellerquiller" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      <a href="https://www.linkedin.com/in/eric-faustino-de-souza-0229b9435/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const loader = document.getElementById('loader');
+      if(!loader) return;
+      const hide = () => {
+        if(loader.classList.contains('done')) return;
+        loader.classList.add('done');
+        setTimeout(() => { loader.style.display = 'none'; }, 800);
+      };
+      const start = () => {
+        window.addEventListener('load', hide);
+        window.setTimeout(hide, 4500);
+      };
+      if(document.readyState === 'complete') start();
+      else window.addEventListener('load', start);
+      if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) hide();
+    })();
+  </script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    document.querySelectorAll('.proj, .skill-card, .exp-item').forEach((el, i) => {
+      el.classList.add('reveal', `reveal-delay-${(i % 3) + 1}`);
+    });
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+  <script>
+    const I18N = {
+      pt: {
+        'nav.experience':'Experiência','nav.projects':'Projetos','nav.skills':'Skills','nav.activities':'Percurso','nav.contact':'Contacto',
+        'hero.status':'Aberto a estágio 2027','hero.subtitle':'Programador Web · Estudante · Criador de Jogos','hero.name':'Eric Souza',
+        'hero.bio':'Sou o Eric Souza. Estudo Informática e Comunicação Organizacional no ISCA-UA (Universidade de Aveiro) e gosto de construir coisas que funcionam de verdade — de sites e sistemas de gestão a jogos e assistentes com IA.',
+        'hero.contact':'Contacto',
+        'sec.experience':'Experiência','sec.projects':'Projetos','sec.skills':'Skills','sec.activities':'Percurso Académico','sec.contact':'Contacto',
+        'edu.badge':'Atual · Em curso','edu.title':'CTeSP em Informática e Comunicação Organizacional','edu.school':'ISCA-UA — Universidade de Aveiro',
+        'edu.desc':'O meu foco atual: desenvolvimento web, bases de dados, sistemas de informação e comunicação organizacional. Estou a consolidar bases fortes para entrar no mercado com experiência prática e projetos reais.',
+        'edu.k1':'Período','edu.v1':'2025 – 2027','edu.k2':'Estágio','edu.v2':'Curricular em 2027','edu.k3':'Foco','edu.v3':'Web · Dados · ERP/Odoo',
+        'edu.timeline':'Percurso','edu.highlights':'Destaques',
+        'tl1.t':'CTeSP Informática e Comunicação Organizacional','tl1.d':'ISCA-UA, Universidade de Aveiro. Web, bases de dados, ERP Odoo. Estágio curricular em 2027.',
+        'tl2.t':'Estágio Erasmus+ na Academia Main()','tl2.d':'Córdoba, Espanha. Aplicação web com APIs em ambiente internacional.',
+        'tl3.t':'Estágios na Mindera School','tl3.d':'Aveiro. Testes de software, relatórios de bugs e projeto próprio.',
+        'tl4.time':'Até Jul 2025','tl4.t':'Curso Profissional de Gestão e Programação de Sistemas Informáticos','tl4.d':'Agrupamento de Escolas. 600 horas de formação em contexto de trabalho.',
+        'hl1.time':'Prova de Aptidão Profissional','hl1.t':'The Silent — 18 valores','hl1.d':'Jogo de terror cooperativo multiplayer desenvolvido como PAP.',
+        'hl2.time':'Formação','hl2.t':'Curso Profissional — 16 valores','hl2.d':'Notas de 17 a 19 em POO, estruturas de dados e redes.',
+        'hl3.t':'À procura de estágio curricular','hl3.d':'Desenvolvimento web na região de Aveiro.',
+        'contact.big':'Vamos conversar.','contact.lead':'Procuro um estágio em desenvolvimento web na região de Aveiro em 2027. Se tens um projeto ou uma vaga, fala comigo.',
+        'footer.location':'Portugal'
+      },
+      en: {
+        'nav.experience':'Experience','nav.projects':'Projects','nav.skills':'Skills','nav.activities':'Education','nav.contact':'Contact',
+        'hero.status':'Open to internship 2027','hero.subtitle':'Web Developer · Student · Game Creator','hero.name':'Eric Souza',
+        'hero.bio':'I\'m Eric Souza. I study Information Technology and Organizational Communication at ISCA-UA (University of Aveiro) and I enjoy building things that actually work — from websites and management systems to games and AI assistants.',
+        'hero.contact':'Contact',
+        'sec.experience':'Experience','sec.projects':'Projects','sec.skills':'Skills','sec.activities':'Academic Journey','sec.contact':'Contact',
+        'edu.badge':'Current · Ongoing','edu.title':'CTeSP in Information Technology and Organizational Communication','edu.school':'ISCA-UA — University of Aveiro',
+        'edu.desc':'My current focus: web development, databases, information systems, and organizational communication. I\'m building a strong foundation to enter the market with practical experience and real projects.',
+        'edu.k1':'Period','edu.v1':'2025 – 2027','edu.k2':'Internship','edu.v2':'Curricular in 2027','edu.k3':'Focus','edu.v3':'Web · Data · ERP/Odoo',
+        'edu.timeline':'Journey','edu.highlights':'Highlights',
+        'tl1.t':'CTeSP in IT and Organizational Communication','tl1.d':'ISCA-UA, University of Aveiro. Web, databases, ERP Odoo. Curricular internship in 2027.',
+        'tl2.t':'Erasmus+ Internship at Academia Main()','tl2.d':'Córdoba, Spain. Web app integrating APIs in an international environment.',
+        'tl3.t':'Internships at Mindera School','tl3.d':'Aveiro. Software testing, bug reports, and a personal project.',
+        'tl4.time':'Until Jul 2025','tl4.t':'Professional Course in IT Systems Management and Programming','tl4.d':'Agrupamento de Escolas. 600 hours of on-the-job training.',
+        'hl1.time':'Professional Aptitude Project','hl1.t':'The Silent — Grade 18','hl1.d':'Co-op multiplayer horror game developed as my PAP.',
+        'hl2.time':'Education','hl2.t':'Professional Course — Grade 16','hl2.d':'Grades 17–19 in OOP, data structures, and networks.',
+        'hl3.t':'Looking for a curricular internship','hl3.d':'Web development in the Aveiro region.',
+        'contact.big':'Let\'s talk.','contact.lead':'I\'m looking for a web development internship in the Aveiro region in 2027. If you have a project or a position, get in touch.',
+        'footer.location':'Portugal'
+      }
+    };
+
+    function detectLang() {
+      const saved = localStorage.getItem('lang');
+      if (saved === 'pt' || saved === 'en') return saved;
+      const nav = (navigator.language || 'pt').toLowerCase();
+      return nav.startsWith('pt') ? 'pt' : 'en';
+    }
+
+    function applyLang(lang) {
+      const dict = I18N[lang] || I18N.pt;
+      document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+      const btn = document.getElementById('lang-toggle');
+      if (btn) btn.textContent = lang === 'pt' ? 'EN' : 'PT';
+      localStorage.setItem('lang', lang);
+    }
+
+    const initial = detectLang();
+    applyLang(initial);
+    document.getElementById('lang-toggle').addEventListener('click', () => {
+      const cur = localStorage.getItem('lang') || initial;
+      applyLang(cur === 'pt' ? 'en' : 'pt');
+    });
+  </script>
+
 </body>
 </html>
